@@ -24,10 +24,11 @@ public class Main {
         }).start();
         while (true) {
             System.out.printf(
-                    "L=%d R=%d Dist=%.1f%n",
+                    "L=%d R=%d Dist=%.1f Sound=%d%n",
                     sensmanger.getLightL(),
                     sensmanger.getLightR(),
-                    sensmanger.getDistance()
+                    sensmanger.getDistance(),
+                    sensmanger.getSound()
             );
             engine.updateMood();
             Thread.sleep(100);

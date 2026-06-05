@@ -53,7 +53,7 @@ public class SensorManager {
     }
 
     public boolean isLoud() {
-        return getSound() > 80;
+        return getSound() > 10;
     }
 
     private void sleep(int ms) {
